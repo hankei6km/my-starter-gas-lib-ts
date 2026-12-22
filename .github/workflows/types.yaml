@@ -57,7 +57,7 @@ jobs:
       # npm に公開するように .npmrc ファイルを設定する
       - uses: actions/setup-node@v7.2.0
         with:
-          node-version: '26.x'
+          node-version: 'latest'
           registry-url: 'https://registry.npmjs.org'
           package-manager-cache: false # never use caching in release builds
 
